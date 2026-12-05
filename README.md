@@ -9,13 +9,9 @@
 
 <a href="mailto:uppalapatiajay72@gmail.com"><img src="assets/recruiter.svg" alt="For recruiters: ECE 2026 graduate seeking embedded, firmware or Linux roles. Core: Embedded C, Linux, microcontrollers. Email uppalapatiajay72@gmail.com" width="100%"></a>
 
-<img src="assets/stats.svg" alt="1 published paper, 3 spot awards, 8 project repositories, CGPA 8.04" width="100%">
-
 I am an **Electronics and Communication Engineering graduate (2026)** who works close to the hardware: firmware, Embedded C, Linux systems and circuit boards. My drone delivery work has gone **from idea to prototype to published paper**.
 
 <img src="assets/s-projects.svg" alt="Projects" width="100%">
-
-<img src="assets/showcase.svg" alt="Slideshow of eight projects" width="100%">
 
 <p align="center"><b>Click any card to open the code.</b></p>
 
@@ -52,7 +48,13 @@ I am an **Electronics and Communication Engineering graduate (2026)** who works 
 
 <img src="assets/s-skills.svg" alt="Skills" width="100%">
 
-<img src="assets/sphere.svg" alt="Rotating 3D sphere of skills" width="100%">
+| | |
+|---|---|
+| **Languages** | Embedded C, Advanced C, C++, Python, Shell scripting |
+| **Linux** | System calls, IPC, pthreads, TCP and UDP sockets, embedded Linux |
+| **Microcontrollers and protocols** | PIC, ESP32, UART, SPI, I2C, CAN |
+| **Tools** | GCC, GDB, Git, Makefiles, MPLAB IDE |
+| **Hardware** | PCB design and fabrication, soldering, oscilloscope, Pixhawk |
 
 <details>
 <summary><b>🧰 All skills in detail</b></summary>
@@ -93,8 +95,6 @@ I am an **Electronics and Communication Engineering graduate (2026)** who works 
 
 </details>
 
-<img src="assets/x-uart.svg" alt="UART waveform decoding to HIRE ME" width="100%">
-
 <img src="assets/s-journey.svg" alt="My journey" width="100%">
 
 <img src="assets/journey.svg" alt="Timeline of internships, publication and awards" width="100%">
@@ -131,6 +131,14 @@ I am an **Electronics and Communication Engineering graduate (2026)** who works 
 <details>
 <summary><b>🎮 Animation playground</b></summary>
 <br>
+
+<img src="assets/stats.svg" alt="1 published paper, 3 spot awards, 8 project repositories, CGPA 8.04" width="100%">
+
+<img src="assets/showcase.svg" alt="Slideshow of eight projects" width="100%">
+
+<img src="assets/sphere.svg" alt="Rotating 3D sphere of skills" width="100%">
+
+<img src="assets/x-uart.svg" alt="UART waveform decoding to HIRE ME" width="100%">
 
 <img src="assets/terminal.svg" alt="Terminal summary" width="100%">
 
