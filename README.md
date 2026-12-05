@@ -6,6 +6,8 @@
 <img src="https://img.shields.io/badge/Open%20to%20embedded%20roles-2ea44f?style=for-the-badge" alt="Open to embedded roles">
 </p>
 
+<a href="mailto:uppalapatiajay72@gmail.com"><img src="assets/recruiter.svg" alt="For recruiters: ECE 2026 graduate seeking embedded, firmware or Linux roles. Core: Embedded C, Linux, microcontrollers. Email uppalapatiajay72@gmail.com" width="100%"></a>
+
 <p align="center"><img src="assets/stats.svg" alt="1 published paper, 3 spot awards, 8 project repositories, CGPA 8.04" width="100%"></p>
 
 <img src="assets/tick1.svg" alt="Skills ticker" width="100%">
@@ -32,6 +34,10 @@ engineer_t ajay = {
 <img src="assets/x-state.svg" alt="How I work: learn, code, debug, build, repeat" width="100%">
 
 <img src="assets/x-uart.svg" alt="UART waveform decoding to HIRE ME" width="100%">
+
+<img src="assets/s-sheet.svg" alt="Datasheet" width="100%">
+
+<img src="assets/datasheet.svg" alt="AJAY-2026 datasheet showing skills as chip pins, features and contact" width="100%">
 
 <img src="assets/s-paper.svg" alt="Published research" width="100%">
 
@@ -102,6 +108,8 @@ engineer_t ajay = {
 
 <img src="assets/x-brake.svg" alt="Simulated automatic braking" width="100%">
 
+<img src="assets/evdash.svg" alt="Concept animation of an EV dashboard with ADAS warning" width="100%">
+
 <img src="assets/s-journey.svg" alt="My journey" width="100%">
 
 <img src="assets/journey.svg" alt="Timeline of internships, publication and awards, 2022 to 2026" width="100%">
@@ -134,6 +142,59 @@ engineer_t ajay = {
 **Community:** Certificate of Appreciation from DevTown · MYBharat national quizzes (Viksit Bharat Young Leaders Dialogue 2026, Janjati Gaurav Varsh, CPR Awareness Week)
 
 <img src="assets/x-matrix.svg" alt="LED matrix: build, debug, ship" width="100%">
+
+<img src="assets/s-challenge.svg" alt="C challenge" width="100%">
+
+**Can you guess the output? Think first, then click.**
+
+**1. Size or length?**
+
+```c
+char s[] = "ajay";
+printf("%zu %zu", sizeof(s), strlen(s));
+```
+
+<details><summary>▶ Show answer</summary>
+
+**Output:** `5 4`
+
+`sizeof` counts the hidden `\0` at the end; `strlen` does not.
+
+</details>
+
+**2. Pointer puzzle**
+
+```c
+int a[] = {10, 20, 30, 40};
+int *p = a;
+printf("%d %d", *(p + 2), *p + 2);
+```
+
+<details><summary>▶ Show answer</summary>
+
+**Output:** `30 12`
+
+`*(p + 2)` reads the third element. `*p + 2` reads the first element, then adds 2.
+
+</details>
+
+**3. Register-style bit twiddling**
+
+```c
+unsigned char x = 0x5A;
+x |=  (1 << 0);
+x &= ~(1 << 4);
+printf("0x%X", x);
+```
+
+<details><summary>▶ Show answer</summary>
+
+**Output:** `0x4B`
+
+Setting bit 0 turns `0x5A` into `0x5B`. Clearing bit 4 then gives `0x4B`.
+
+</details>
+
 
 <img src="assets/s-connect.svg" alt="Connect" width="100%">
 
