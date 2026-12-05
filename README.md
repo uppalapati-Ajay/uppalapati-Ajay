@@ -29,7 +29,9 @@ engineer_t ajay = {
 };
 ```
 
-<img src="assets/t-bus.svg" alt="" width="100%">
+<img src="assets/x-state.svg" alt="How I work: learn, code, debug, build, repeat" width="100%">
+
+<img src="assets/x-uart.svg" alt="UART waveform decoding to HIRE ME" width="100%">
 
 <img src="assets/s-paper.svg" alt="Published research" width="100%">
 
@@ -37,13 +39,13 @@ engineer_t ajay = {
 
 <a href="https://doi.org/10.56726/IRJMETS95886"><img src="assets/paper.svg" alt="A Smart Drone Delivery System for Medicine and Essentials, IRJMETS, April 2026" width="100%"></a>
 
-<img src="assets/t-wave.svg" alt="" width="100%">
+<img src="assets/x-bugs.svg" alt="Robot clearing bugs" width="100%">
 
 <img src="assets/s-awards.svg" alt="Awards" width="100%">
 
 <img src="assets/awards.svg" alt="Three Emertxe spot awards: problem solving, 100% attendance, clean code and documentation" width="100%">
 
-<img src="assets/t-led.svg" alt="" width="100%">
+<img src="assets/x-logic.svg" alt="Logic analyzer signals" width="100%">
 
 <img src="assets/s-skills.svg" alt="Skill stack" width="100%">
 
@@ -98,7 +100,7 @@ engineer_t ajay = {
 
 </details>
 
-<img src="assets/t-bus.svg" alt="" width="100%">
+<img src="assets/x-brake.svg" alt="Simulated automatic braking" width="100%">
 
 <img src="assets/s-journey.svg" alt="My journey" width="100%">
 
@@ -114,7 +116,7 @@ engineer_t ajay = {
 
 **Coursework:** Digital Electronics, Microprocessors and Microcontrollers, Digital Signal Processing, Embedded Systems Design, VLSI Design, Internet of Things, PCB Design
 
-<img src="assets/t-wave.svg" alt="" width="100%">
+<img src="assets/x-boot.svg" alt="Boot progress bar" width="100%">
 
 <img src="assets/s-certs.svg" alt="Certifications" width="100%">
 
@@ -131,7 +133,7 @@ engineer_t ajay = {
 
 **Community:** Certificate of Appreciation from DevTown · MYBharat national quizzes (Viksit Bharat Young Leaders Dialogue 2026, Janjati Gaurav Varsh, CPR Awareness Week)
 
-<img src="assets/t-led.svg" alt="" width="100%">
+<img src="assets/x-matrix.svg" alt="LED matrix: build, debug, ship" width="100%">
 
 <img src="assets/s-connect.svg" alt="Connect" width="100%">
 
