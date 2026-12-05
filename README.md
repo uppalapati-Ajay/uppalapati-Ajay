@@ -1,4 +1,5 @@
-<p align="center"><img src="assets/hero.svg" alt="Sai Venkata Ajay Uppalapati, Embedded Software Engineer" width="100%"></p>
+<img src="assets/hero.svg" alt="Sai Venkata Ajay Uppalapati, Embedded Software Engineer, with portrait" width="100%">
+
 <p align="center">
 <a href="https://www.linkedin.com/in/ajay-uppalapati-06865124b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:uppalapatiajay72@gmail.com"><img src="https://img.shields.io/badge/Email%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
@@ -8,83 +9,16 @@
 
 <a href="mailto:uppalapatiajay72@gmail.com"><img src="assets/recruiter.svg" alt="For recruiters: ECE 2026 graduate seeking embedded, firmware or Linux roles. Core: Embedded C, Linux, microcontrollers. Email uppalapatiajay72@gmail.com" width="100%"></a>
 
-<p align="center"><img src="assets/stats.svg" alt="1 published paper, 3 spot awards, 8 project repositories, CGPA 8.04" width="100%"></p>
-
-<img src="assets/tick1.svg" alt="Skills ticker" width="100%">
-
-<img src="assets/s-about.svg" alt="About me" width="100%">
-
-<img src="assets/terminal.svg" alt="Terminal summary of my journey" width="100%">
+<img src="assets/stats.svg" alt="1 published paper, 3 spot awards, 8 project repositories, CGPA 8.04" width="100%">
 
 I am an **Electronics and Communication Engineering graduate (2026)** who works close to the hardware: firmware, Embedded C, Linux systems and circuit boards. My drone delivery work has gone **from idea to prototype to published paper**.
 
-```c
-engineer_t ajay = {
-    .role      = "Embedded Software Engineer",
-    .location  = "Andhra Pradesh, India",
-    .degree    = "B.Tech ECE, 2026 (CGPA 8.04)",
-    .trained   = "Emertxe, Bengaluru",
-    .core      = { "Embedded C", "Linux internals", "Microcontrollers" },
-    .builds    = { "Drones", "ESP32 systems", "C tools", "PCBs" },
-    .seeking   = "Firmware / Embedded C / Linux roles",
-    .available = true
-};
-```
-
-<img src="assets/x-state.svg" alt="How I work: learn, code, debug, build, repeat" width="100%">
-
-<img src="assets/x-uart.svg" alt="UART waveform decoding to HIRE ME" width="100%">
-
-<img src="assets/s-sheet.svg" alt="Datasheet" width="100%">
-
-<img src="assets/datasheet.svg" alt="AJAY-2026 datasheet showing skills as chip pins, features and contact" width="100%">
-
-<img src="assets/s-paper.svg" alt="Published research" width="100%">
-
-<img src="assets/drone.svg" alt="Aero Drop drone delivery animation" width="100%">
-
-<a href="https://doi.org/10.56726/IRJMETS95886"><img src="assets/paper.svg" alt="A Smart Drone Delivery System for Medicine and Essentials, IRJMETS, April 2026" width="100%"></a>
-
-<img src="assets/x-bugs.svg" alt="Robot clearing bugs" width="100%">
-
-<img src="assets/s-awards.svg" alt="Awards" width="100%">
-
-<img src="assets/awards.svg" alt="Three Emertxe spot awards: problem solving, 100% attendance, clean code and documentation" width="100%">
-
-<img src="assets/x-logic.svg" alt="Logic analyzer signals" width="100%">
-
-<img src="assets/s-skills.svg" alt="Skill stack" width="100%">
-
-<img src="assets/orbit.svg" alt="Orbiting skills" width="100%">
-
-**Programming**
-<p><img src="https://img.shields.io/badge/Embedded%20C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="Embedded C"> <img src="https://img.shields.io/badge/Advanced%20C-1f425f?style=for-the-badge&logo=c&logoColor=white" alt="Advanced C"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell"></p>
-
-**Embedded and protocols**
-<p><img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"> <img src="https://img.shields.io/badge/PIC-b8001f?style=for-the-badge" alt="PIC"> <img src="https://img.shields.io/badge/BeagleBone%20Black-444444?style=for-the-badge" alt="BeagleBone Black"> <img src="https://img.shields.io/badge/UART-2e7d6b?style=for-the-badge" alt="UART"> <img src="https://img.shields.io/badge/SPI-2e7d6b?style=for-the-badge" alt="SPI"> <img src="https://img.shields.io/badge/I2C-2e7d6b?style=for-the-badge" alt="I2C"> <img src="https://img.shields.io/badge/CAN-2e7d6b?style=for-the-badge" alt="CAN"> <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT"> <img src="https://img.shields.io/badge/TCP%2FIP-2e7d6b?style=for-the-badge" alt="TCP/IP"></p>
-
-**Linux and tools**
-<p><img src="https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"> <img src="https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white" alt="Vim"> <img src="https://img.shields.io/badge/GCC-555555?style=for-the-badge&logo=gnu&logoColor=white" alt="GCC"> <img src="https://img.shields.io/badge/GDB-555555?style=for-the-badge&logo=gnu&logoColor=white" alt="GDB"> <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"></p>
-
-| Area | Details |
-|---|---|
-| **C in depth** | Pointers, function pointers, structures, dynamic memory, file I/O, bitwise operations, command-line arguments |
-| **Data structures** | Linked lists, stacks, queues, trees, searching, sorting, hashing |
-| **Linux system programming** | System calls, IPC (pipes, FIFO, shared memory), semaphores, mutex, pthreads, TCP and UDP sockets |
-| **Embedded Linux** | U-Boot, cross compiling, kernel porting and customisation, ARM board bring-up (BeagleBone Black) |
-| **Microcontrollers** | PIC, ESP32, GPIO, ADC, timers, counters, interrupts, character LCD |
-| **Toolchain** | GCC, XC8, ARM-Linux-gcc, GDB, Makefiles, MPLAB IDE |
-| **Hardware** | PCB design (Livewire, PCB Wizard), fabrication, soldering, oscilloscope, multimeter |
-| **UAV and IoT** | Pixhawk 2.4.8, Mission Planner, MAVLink, NEO-8M GPS, ToF sensors |
-| **VLSI and digital** | Digital electronics, VLSI design flow from RTL to GDS (course and workshop exposure) |
-
-<img src="assets/tick2.svg" alt="Tools ticker" width="100%">
-
 <img src="assets/s-projects.svg" alt="Projects" width="100%">
 
-<img src="assets/showcase.svg" alt="Animated slideshow of eight projects" width="100%">
+<img src="assets/showcase.svg" alt="Slideshow of eight projects" width="100%">
 
 <p align="center"><b>Click any card to open the code.</b></p>
+
 <p align="center">
 <a href="https://github.com/uppalapati-Ajay/Aero-Drop-Drone-Delivery"><img src="assets/p-drone.svg" alt="Aero Drop: GPS delivery drone prototype with servo payload release" width="49%"></a>
 <a href="https://github.com/uppalapati-Ajay/Advanced_driver_Assistance_System"><img src="assets/p-adas.svg" alt="ADAS Simulator: Collision warning, emergency braking, adaptive cruise" width="49%"></a>
@@ -108,13 +42,62 @@ engineer_t ajay = {
 
 </details>
 
-<img src="assets/x-brake.svg" alt="Simulated automatic braking" width="100%">
+<img src="assets/s-paper.svg" alt="Published research" width="100%">
 
-<img src="assets/evdash.svg" alt="Concept animation of an EV dashboard with ADAS warning" width="100%">
+<a href="https://doi.org/10.56726/IRJMETS95886"><img src="assets/paper.svg" alt="A Smart Drone Delivery System for Medicine and Essentials, IRJMETS, April 2026" width="100%"></a>
+
+<img src="assets/s-awards.svg" alt="Awards" width="100%">
+
+<img src="assets/awards.svg" alt="Three Emertxe spot awards: problem solving, attendance, clean code" width="100%">
+
+<img src="assets/s-skills.svg" alt="Skills" width="100%">
+
+<img src="assets/sphere.svg" alt="Rotating 3D sphere of skills" width="100%">
+
+<details>
+<summary><b>🧰 All skills in detail</b></summary>
+<br>
+
+**Programming**
+<p><img src="https://img.shields.io/badge/Embedded%20C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="Embedded C"> <img src="https://img.shields.io/badge/Advanced%20C-1f425f?style=for-the-badge&logo=c&logoColor=white" alt="Advanced C"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell"></p>
+
+**Embedded and protocols**
+<p><img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"> <img src="https://img.shields.io/badge/PIC-b8001f?style=for-the-badge" alt="PIC"> <img src="https://img.shields.io/badge/BeagleBone%20Black-444444?style=for-the-badge" alt="BeagleBone Black"> <img src="https://img.shields.io/badge/UART-2e7d6b?style=for-the-badge" alt="UART"> <img src="https://img.shields.io/badge/SPI-2e7d6b?style=for-the-badge" alt="SPI"> <img src="https://img.shields.io/badge/I2C-2e7d6b?style=for-the-badge" alt="I2C"> <img src="https://img.shields.io/badge/CAN-2e7d6b?style=for-the-badge" alt="CAN"> <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="MQTT"> <img src="https://img.shields.io/badge/TCP%2FIP-2e7d6b?style=for-the-badge" alt="TCP/IP"></p>
+
+**Linux and tools**
+<p><img src="https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"> <img src="https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white" alt="Vim"> <img src="https://img.shields.io/badge/GCC-555555?style=for-the-badge&logo=gnu&logoColor=white" alt="GCC"> <img src="https://img.shields.io/badge/GDB-555555?style=for-the-badge&logo=gnu&logoColor=white" alt="GDB"> <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"></p>
+
+| Area | Details |
+|---|---|
+| **C in depth** | Pointers, function pointers, structures, dynamic memory, file I/O, bitwise operations, command-line arguments |
+| **Data structures** | Linked lists, stacks, queues, trees, searching, sorting, hashing |
+| **Linux system programming** | System calls, IPC (pipes, FIFO, shared memory), semaphores, mutex, pthreads, TCP and UDP sockets |
+| **Embedded Linux** | U-Boot, cross compiling, kernel porting and customisation, ARM board bring-up (BeagleBone Black) |
+| **Microcontrollers** | PIC, ESP32, GPIO, ADC, timers, counters, interrupts, character LCD |
+| **Toolchain** | GCC, XC8, ARM-Linux-gcc, GDB, Makefiles, MPLAB IDE |
+| **Hardware** | PCB design (Livewire, PCB Wizard), fabrication, soldering, oscilloscope, multimeter |
+| **UAV and IoT** | Pixhawk 2.4.8, Mission Planner, MAVLink, NEO-8M GPS, ToF sensors |
+| **VLSI and digital** | Digital electronics, VLSI design flow from RTL to GDS (course and workshop exposure) |
+
+<img src="assets/orbit.svg" alt="Orbiting skills" width="100%">
+
+<img src="assets/x-logic.svg" alt="Logic analyzer signals" width="100%">
+
+</details>
+
+<details>
+<summary><b>📟 My datasheet: AJAY-2026</b></summary>
+<br>
+
+<img src="assets/datasheet.svg" alt="AJAY-2026 datasheet with skills as chip pins" width="100%">
+
+</details>
+
+<img src="assets/x-uart.svg" alt="UART waveform decoding to HIRE ME" width="100%">
 
 <img src="assets/s-journey.svg" alt="My journey" width="100%">
 
-<img src="assets/journey.svg" alt="Timeline of internships, publication and awards, 2022 to 2026" width="100%">
+<img src="assets/journey.svg" alt="Timeline of internships, publication and awards" width="100%">
 
 ### 🎓 Education
 
@@ -126,9 +109,9 @@ engineer_t ajay = {
 
 **Coursework:** Digital Electronics, Microprocessors and Microcontrollers, Digital Signal Processing, Embedded Systems Design, VLSI Design, Internet of Things, PCB Design
 
-<img src="assets/x-boot.svg" alt="Boot progress bar" width="100%">
-
-<img src="assets/s-certs.svg" alt="Certifications" width="100%">
+<details>
+<summary><b>📜 Certifications</b></summary>
+<br>
 
 | Certification | By | When |
 |---|---|---|
@@ -143,9 +126,33 @@ engineer_t ajay = {
 
 **Community:** Certificate of Appreciation from DevTown · MYBharat national quizzes (Viksit Bharat Young Leaders Dialogue 2026, Janjati Gaurav Varsh, CPR Awareness Week)
 
+</details>
+
+<details>
+<summary><b>🎮 Animation playground</b></summary>
+<br>
+
+<img src="assets/terminal.svg" alt="Terminal summary" width="100%">
+
+<img src="assets/x-state.svg" alt="Learn, code, debug, build loop" width="100%">
+
+<img src="assets/drone.svg" alt="Drone delivery animation" width="100%">
+
+<img src="assets/evdash.svg" alt="EV dashboard concept animation" width="100%">
+
+<img src="assets/x-brake.svg" alt="Simulated automatic braking" width="100%">
+
+<img src="assets/x-bugs.svg" alt="Robot clearing bugs" width="100%">
+
+<img src="assets/x-boot.svg" alt="Boot progress bar" width="100%">
+
 <img src="assets/x-matrix.svg" alt="LED matrix: build, debug, ship" width="100%">
 
-<img src="assets/s-challenge.svg" alt="C challenge" width="100%">
+</details>
+
+<details>
+<summary><b>🧠 C challenge: can you guess the output?</b></summary>
+<br>
 
 **Can you guess the output? Think first, then click.**
 
@@ -197,6 +204,7 @@ Setting bit 0 turns `0x5A` into `0x5B`. Clearing bit 4 then gives `0x4B`.
 
 </details>
 
+</details>
 
 <img src="assets/s-connect.svg" alt="Connect" width="100%">
 

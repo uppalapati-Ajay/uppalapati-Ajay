@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ajay's Project Galaxy</title>
+<meta name="description" content="Interactive 3D portfolio of Sai Venkata Ajay Uppalapati, embedded software engineer.">
+<style>
+:root{--bg:#0b0720;--panel:#150f30ee;--ink:#f7f5ff;--mut:#b3a9d9;--pink:#ff6ad5;--cyan:#36e0ff;--gold:#ffb86b;--line:#4b3a8f}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+header{position:fixed;left:16px;right:16px;top:14px;pointer-events:none}
+h1{margin:0;font-size:clamp(20px,4vw,34px);background:linear-gradient(90deg,var(--pink),var(--cyan),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{margin:2px 0;color:var(--mut);font-size:14px}
+nav{position:fixed;left:0;right:0;bottom:calc(12px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:0 10px}
+button,.btn{font:600 14px system-ui;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:9px 15px;cursor:pointer;text-decoration:none;display:inline-block}
+button:hover,.btn:hover,button:focus-visible,.btn:focus-visible{border-color:var(--cyan);outline:none}
+#card{position:fixed;right:14px;top:92px;width:min(390px,calc(100% - 28px));max-height:calc(100% - 200px);overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 20px 60px #0008;transform:translateX(120%);visibility:hidden;transition:transform .45s cubic-bezier(.2,.8,.2,1),visibility .45s}
+#card.on{transform:none;visibility:visible}
+#card h2{margin:0 0 8px;font-size:23px;color:var(--cyan)}#card ul{padding-left:18px}#card a{color:var(--cyan)}
+#card .btn{margin:8px 8px 0 0;color:var(--ink)}#close{float:right;padding:3px 11px}
+#card img{width:130px;height:130px;border-radius:50%;display:block;margin:0 auto 10px;border:3px solid var(--pink)}
+.tag{color:var(--gold);font:600 13px ui-monospace,monospace}
+@media(max-width:640px){#card{top:auto;bottom:120px;max-height:55%}}
+@media(prefers-reduced-motion:reduce){#card{transition:none}}
+</style></head><body>
+<canvas id="c" aria-label="3D galaxy of projects. Use the Projects button for a list."></canvas>
+<header><h1>Sai Venkata Ajay Uppalapati</h1><p>Embedded Software Engineer · drag to rotate · scroll or pinch to zoom · tap a planet</p></header>
+<aside id="card" aria-live="polite"></aside>
+<nav id="nav"></nav>
+<script>
+const GH='https://github.com/uppalapati-Ajay/';
+const P=[{"name": "Aero Drop", "d": "GPS delivery drone prototype with servo payload release.", "tech": "Pixhawk \u00b7 ESP32 \u00b7 ToF", "c": "#ffb86b", "repo": "Aero-Drop-Drone-Delivery"}, {"name": "ADAS Simulator", "d": "Collision warning, emergency braking, adaptive cruise.", "tech": "ESP32 sim \u00b7 MQTT \u00b7 JS", "c": "#36e0ff", "repo": "Advanced_driver_Assistance_System"}, {"name": "Smart Irrigation", "d": "Simulated soil monitoring and pump control, live view.", "tech": "ESP32 sim \u00b7 MQTT", "c": "#ff6ad5", "repo": "smart-irrigation-esp32"}, {"name": "DentX-Slim", "d": "Dental X-ray sensor design proposal for a hackathon.", "tech": "Python \u00b7 Simulation", "c": "#c39bff", "repo": "dentx-slim"}, {"name": "APC Calculator", "d": "Maths on numbers of any size: + - x / % and factorial.", "tech": "C \u00b7 Doubly linked lists", "c": "#ff6ad5", "repo": "Arbitrary_precision_calculator"}, {"name": "Steganography", "d": "Hides secret data inside BMP images and recovers it.", "tech": "C \u00b7 LSB \u00b7 Bitwise", "c": "#36e0ff", "repo": "Image-Steganography-in-C"}, {"name": "MP3 Tag Editor", "d": "Reads and edits ID3 tags without touching the audio.", "tech": "C \u00b7 Binary files", "c": "#7dffb0", "repo": "MP3-Tag-Reader-Editor-in-C"}, {"name": "Address Book", "d": "Contacts with validation and file storage.", "tech": "C \u00b7 Structures \u00b7 Files", "c": "#ffb86b", "repo": "Address-Book-in-C"}];
+const LIVE={'Aero-Drop-Drone-Delivery':'https://aero-drop-drone-delivery.vercel.app','dentx-slim':'https://uppalapati-ajay.github.io/dentx-slim/'};
+const SK=["Embedded C", "Linux", "ESP32", "UART", "SPI", "I2C", "CAN", "MQTT", "PIC", "PCB", "Pixhawk", "MAVLink", "GDB", "Git", "Python", "C++", "pthreads", "IPC", "Sockets", "U-Boot", "BeagleBone", "ADC", "Timers", "Shell"];
+const $=s=>document.querySelector(s),cv=$('#c'),g=cv.getContext('2d'),card=$('#card');
+const btn=(t,u)=>`<a class="btn" href="${u}" target="_blank" rel="noopener">${t}</a>`;
+const PAGES={
+About:`<img src="avatar.jpg" alt="Portrait of Ajay"><h2>About me</h2><p>Electronics and Communication Engineering graduate (2026) from Andhra Pradesh. I work with Embedded C, Linux system programming, microcontrollers and circuit boards.</p><p><b>Looking for:</b> Embedded Software, Firmware and Linux roles.</p><p class="tag">B.Tech CGPA 8.04 · Diploma 8.67</p>`,
+Projects:'',
+Paper:`<h2>Published research</h2><p><b>A Smart Drone Delivery System for Medicine and Essentials</b></p><p>International Research Journal of Modernization in Engineering Technology and Science, Vol 08, Issue 04, April 2026.</p>${btn('Open DOI','https://doi.org/10.56726/IRJMETS95886')}`,
+Awards:`<h2>Emertxe spot awards</h2><ul><li>Problem solving, Advanced C mid module (Sep 2026)</li><li>100% attendance, Advanced C end module (Nov 2026)</li><li>Code guidelines, naming, documentation and neatness (Nov 2026)</li></ul>`,
+Journey:`<h2>Internships</h2><ul><li>Emertxe, Embedded Systems (Jun–Jul 2026)</li><li>Codec Technologies, Digital Electronics and VLSI (Aug–Nov 2025)</li><li>Hex Softwares, C++ (offer letter, Sep 2025)</li><li>SkillDzire, VLSI (May–Jun 2025)</li><li>Visakhapatnam International Airport, CNS (May–Jun 2025)</li><li>BIST Technologies, Python (Jul 2024)</li><li>Dixon Technologies, LED TV manufacturing (Jun–Dec 2022)</li></ul>`,
+Contact:`<h2>Let's talk</h2><p>Hiring for embedded or firmware roles?</p><p>uppalapatiajay72@gmail.com</p>${btn('Email me','mailto:uppalapatiajay72@gmail.com')}${btn('LinkedIn','https://www.linkedin.com/in/ajay-uppalapati-06865124b')}${btn('GitHub','https://github.com/uppalapati-Ajay')}`};
+let focus=-1;
+function open_(html){card.innerHTML='<button id="close" aria-label="Close">✕</button>'+html;card.classList.add('on');card.scrollTop=0;$('#close').onclick=shut}
+function shut(){card.classList.remove('on');focus=-1}
+function project(i){const p=P[i];focus=i;open_(`<h2 style="color:${p.c}">${p.name}</h2><p>${p.d}</p><p class="tag">${p.tech}</p>${btn('View code',GH+p.repo)}${LIVE[p.repo]?btn('Live demo',LIVE[p.repo]):''}`)}
+function show(k){focus=-1;if(k!=='Projects')return open_(PAGES[k]);open_('<h2>Projects</h2>'+P.map((p,i)=>`<p><button data-i="${i}">${p.name}</button></p>`).join(''));card.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>project(+b.dataset.i))}
+Object.keys(PAGES).forEach(k=>{const b=document.createElement('button');b.textContent=k;b.onclick=()=>show(k);$('#nav').appendChild(b)});
+addEventListener('keydown',e=>{if(e.key==='Escape')shut()});
+
+let W,H,dpr,rx=innerWidth<640?-.72:-.38,ry=0,zoom=1,t=0,hits=[],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function size(){dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;g.setTransform(dpr,0,0,dpr,0,0)}
+addEventListener('resize',size);size();
+const R=(a,b)=>a+Math.random()*(b-a);
+const stars=Array.from({length:600},()=>({x:R(-900,900),y:R(-900,900),z:R(-900,900),s:R(.5,2)}));
+const cloud=SK.map((s,i)=>{const y=1-2*(i+.5)/SK.length,r=Math.sqrt(1-y*y),a=i*2.39996;return{s,x:Math.cos(a)*r*125,y:y*125,z:Math.sin(a)*r*125}});
+function proj(x,y,z){const cy=Math.cos(ry),sy=Math.sin(ry),cx=Math.cos(rx),sx=Math.sin(rx);
+ let X=x*cy+z*sy,Z=-x*sy+z*cy,Y=y*cx-Z*sx;Z=y*sx+Z*cx;
+ const f=900/(900+Z),k=zoom*Math.min(1,Math.max(W,420)/900,H/620)*1.05;return{x:W/2+X*f*k,y:H/2+Y*f*k,z:Z,f:f*k}}
+const orbit=i=>230+(i%4)*55;
+function planet(i,time){const a=i/P.length*Math.PI*2+time*(.12+(i%4)*.015);return[Math.cos(a)*orbit(i),Math.sin(i*2.1)*55,Math.sin(a)*orbit(i)]}
+function glow(x,y,r,c){const q=g.createRadialGradient(x,y,0,x,y,r);q.addColorStop(0,c);q.addColorStop(1,'transparent');g.fillStyle=q;g.beginPath();g.arc(x,y,r,0,7);g.fill()}
+let drag=null,pts=new Map(),pinch=0,moved=0,last=performance.now();
+function frame(now){const dt=Math.min((now-last)/1000,.05);last=now;if(!still&&focus<0){t+=dt;if(!drag)ry+=dt*.08}
+ g.clearRect(0,0,W,H);glow(W*.2,H*.25,Math.max(W,H)*.5,'#7c4dff30');glow(W*.85,H*.8,Math.max(W,H)*.5,'#ff6ad522');
+ for(const s of stars){const p=proj(s.x,s.y,s.z);if(p.f<=0)continue;g.globalAlpha=.35+.35*Math.sin(t*2+s.x);g.fillStyle='#d8d0ff';g.fillRect(p.x,p.y,s.s,s.s)}
+ g.globalAlpha=1;
+ for(let k=0;k<4;k++){g.beginPath();for(let a=0;a<=64;a++){const q=a/64*Math.PI*2,p=proj(Math.cos(q)*orbit(k),0,Math.sin(q)*orbit(k));a?g.lineTo(p.x,p.y):g.moveTo(p.x,p.y)}g.strokeStyle='#4b3a8f88';g.lineWidth=1;g.stroke()}
+ const items=[];const core=proj(0,0,0);items.push({z:0,draw(){glow(core.x,core.y,115*core.f,'#ff6ad566');g.fillStyle='#150f30';g.strokeStyle='#a98bff';g.lineWidth=3;g.beginPath();g.arc(core.x,core.y,48*core.f,0,7);g.fill();g.stroke();g.fillStyle='#fff';g.font=`700 ${26*core.f}px ui-monospace,monospace`;g.textAlign='center';g.textBaseline='middle';g.fillText('AJAY',core.x,core.y)}});
+ for(const s of cloud){const a=t*.3,x=s.x*Math.cos(a)+s.z*Math.sin(a),z=-s.x*Math.sin(a)+s.z*Math.cos(a),p=proj(x,s.y,z);items.push({z:p.z,draw(){g.globalAlpha=Math.max(.2,Math.min(.9,.55-p.z/250));g.fillStyle='#b3a9d9';g.font=`${12*p.f}px ui-monospace,monospace`;g.textAlign='center';g.fillText(s.s,p.x,p.y);g.globalAlpha=1}})}
+ hits=[];P.forEach((pr,i)=>{const p=proj(...planet(i,t)),r=Math.max(7,19*p.f*(focus===i?1.5:1));items.push({z:p.z,draw(){hits.push({x:p.x,y:p.y,r:r+14,i});glow(p.x,p.y,r*2.8,pr.c+'77');
+  const q=g.createRadialGradient(p.x-r*.35,p.y-r*.35,1,p.x,p.y,r);q.addColorStop(0,'#fff');q.addColorStop(.35,pr.c);q.addColorStop(1,'#241a55');g.fillStyle=q;g.beginPath();g.arc(p.x,p.y,r,0,7);g.fill();
+  if(i%3===0){g.strokeStyle=pr.c;g.lineWidth=2;g.beginPath();g.ellipse(p.x,p.y,r*1.8,r*.5,-.35,0,7);g.stroke()}
+  g.fillStyle='#f7f5ff';g.font=`600 ${Math.max(11,14*p.f)}px system-ui`;g.textAlign='center';g.fillText(pr.name,p.x,p.y+r+14)}})});
+ items.sort((a,b)=>b.z-a.z).forEach(o=>o.draw());window.__hits=hits;requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+cv.addEventListener('pointerdown',e=>{pts.set(e.pointerId,e);cv.setPointerCapture(e.pointerId);drag={x:e.clientX,y:e.clientY};moved=0;pinch=0});
+cv.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,e);
+ if(pts.size===2){const[a,b]=[...pts.values()],d=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);if(pinch)zoom=Math.max(.5,Math.min(2.5,zoom*d/pinch));pinch=d;moved=99;return}
+ const dx=e.clientX-drag.x,dy=e.clientY-drag.y;moved+=Math.abs(dx)+Math.abs(dy);ry+=dx*.006;rx=Math.max(-1.3,Math.min(1.3,rx-dy*.005));drag={x:e.clientX,y:e.clientY}});
+function up(e){pts.delete(e.pointerId);pinch=0;if(!pts.size){if(moved<8&&e.type==='pointerup'){const h=[...hits].reverse().find(h=>Math.hypot(h.x-e.clientX,h.y-e.clientY)<h.r);h?project(h.i):shut()}drag=null}else{const a=[...pts.values()][0];drag={x:a.clientX,y:a.clientY}}}
+cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+cv.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.max(.5,Math.min(2.5,zoom*(e.deltaY<0?1.08:.92)))},{passive:false});
+</script></body></html>
