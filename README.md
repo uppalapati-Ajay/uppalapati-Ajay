@@ -82,6 +82,8 @@ engineer_t ajay = {
 
 <img src="assets/s-projects.svg" alt="Projects" width="100%">
 
+<img src="assets/showcase.svg" alt="Animated slideshow of eight projects" width="100%">
+
 <p align="center"><b>Click any card to open the code.</b></p>
 <p align="center">
 <a href="https://github.com/uppalapati-Ajay/Aero-Drop-Drone-Delivery"><img src="assets/p-drone.svg" alt="Aero Drop: GPS delivery drone prototype with servo payload release" width="49%"></a>
