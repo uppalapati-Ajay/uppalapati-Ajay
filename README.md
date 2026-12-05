@@ -1,7 +1,4 @@
 <p align="center"><img src="assets/hero.svg" alt="Sai Venkata Ajay Uppalapati, Embedded Software Engineer" width="100%"></p>
-
-<p align="center"><img src="assets/avatar.png" alt="Portrait of Sai Venkata Ajay Uppalapati" width="240"></p>
-
 <p align="center">
 <a href="https://www.linkedin.com/in/ajay-uppalapati-06865124b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:uppalapatiajay72@gmail.com"><img src="https://img.shields.io/badge/Email%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
@@ -11,7 +8,11 @@
 
 <p align="center"><img src="assets/stats.svg" alt="1 published paper, 3 spot awards, 8 project repositories, CGPA 8.04" width="100%"></p>
 
+<img src="assets/tick1.svg" alt="Skills ticker" width="100%">
+
 <img src="assets/s-about.svg" alt="About me" width="100%">
+
+<img src="assets/terminal.svg" alt="Terminal summary of my journey" width="100%">
 
 I am an **Electronics and Communication Engineering graduate (2026)** who works close to the hardware: firmware, Embedded C, Linux systems and circuit boards. My drone delivery work has gone **from idea to prototype to published paper**.
 
@@ -28,15 +29,25 @@ engineer_t ajay = {
 };
 ```
 
+<img src="assets/t-bus.svg" alt="" width="100%">
+
 <img src="assets/s-paper.svg" alt="Published research" width="100%">
 
+<img src="assets/drone.svg" alt="Aero Drop drone delivery animation" width="100%">
+
 <a href="https://doi.org/10.56726/IRJMETS95886"><img src="assets/paper.svg" alt="A Smart Drone Delivery System for Medicine and Essentials, IRJMETS, April 2026" width="100%"></a>
+
+<img src="assets/t-wave.svg" alt="" width="100%">
 
 <img src="assets/s-awards.svg" alt="Awards" width="100%">
 
 <img src="assets/awards.svg" alt="Three Emertxe spot awards: problem solving, 100% attendance, clean code and documentation" width="100%">
 
+<img src="assets/t-led.svg" alt="" width="100%">
+
 <img src="assets/s-skills.svg" alt="Skill stack" width="100%">
+
+<img src="assets/orbit.svg" alt="Orbiting skills" width="100%">
 
 **Programming**
 <p><img src="https://img.shields.io/badge/Embedded%20C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="Embedded C"> <img src="https://img.shields.io/badge/Advanced%20C-1f425f?style=for-the-badge&logo=c&logoColor=white" alt="Advanced C"> <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell"></p>
@@ -58,6 +69,8 @@ engineer_t ajay = {
 | **Hardware** | PCB design (Livewire, PCB Wizard), fabrication, soldering, oscilloscope, multimeter |
 | **UAV and IoT** | Pixhawk 2.4.8, Mission Planner, MAVLink, NEO-8M GPS, ToF sensors |
 | **VLSI and digital** | Digital electronics, VLSI design flow from RTL to GDS (course and workshop exposure) |
+
+<img src="assets/tick2.svg" alt="Tools ticker" width="100%">
 
 <img src="assets/s-projects.svg" alt="Projects" width="100%">
 
@@ -85,6 +98,8 @@ engineer_t ajay = {
 
 </details>
 
+<img src="assets/t-bus.svg" alt="" width="100%">
+
 <img src="assets/s-journey.svg" alt="My journey" width="100%">
 
 <img src="assets/journey.svg" alt="Timeline of internships, publication and awards, 2022 to 2026" width="100%">
@@ -98,6 +113,8 @@ engineer_t ajay = {
 | 2020 | Class X | Z.P.H.S Kadiyadda, Tadepalligudem | **9.7** |
 
 **Coursework:** Digital Electronics, Microprocessors and Microcontrollers, Digital Signal Processing, Embedded Systems Design, VLSI Design, Internet of Things, PCB Design
+
+<img src="assets/t-wave.svg" alt="" width="100%">
 
 <img src="assets/s-certs.svg" alt="Certifications" width="100%">
 
@@ -113,6 +130,8 @@ engineer_t ajay = {
 | VLSI Design Flow: RTL to GDS | ChipXpert Technologies | Nov 2025 |
 
 **Community:** Certificate of Appreciation from DevTown · MYBharat national quizzes (Viksit Bharat Young Leaders Dialogue 2026, Janjati Gaurav Varsh, CPR Awareness Week)
+
+<img src="assets/t-led.svg" alt="" width="100%">
 
 <img src="assets/s-connect.svg" alt="Connect" width="100%">
 

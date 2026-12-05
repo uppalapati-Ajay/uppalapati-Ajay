@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 70" width="1200" height="70" role="img" aria-label="PCB DESIGN, PIXHAWK, MAVLINK, BEAGLEBONE, U-BOOT, GDB, GIT, WIRESHARK, PYTHON, C++"><style>text{font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace}
+.run{fill:none;stroke-linecap:round;stroke-dasharray:30 600;animation:run 3.6s linear infinite}
+@keyframes run{from{stroke-dashoffset:630}to{stroke-dashoffset:0}}
+.blink{animation:blink 1.6s ease-in-out infinite}@keyframes blink{50%{opacity:.2}}
+.flow{stroke-dasharray:10 10;animation:flow 1s linear infinite}@keyframes flow{to{stroke-dashoffset:-20}}
+.spin{animation:spin 9s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}
+.bob{animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-8px)}}
+.shine{animation:shine 4s ease-in-out infinite}@keyframes shine{0%{transform:translateX(-300px)}60%,100%{transform:translateX(1400px)}}
+.sweep{animation:sweep 2.8s linear infinite}@keyframes sweep{from{transform:translateX(0)}to{transform:translateX(-240px)}}</style><clipPath id="c"><rect width="1200" height="70" rx="18"/></clipPath><g clip-path="url(#c)"><rect width="1200" height="70" fill="#07251a"/><g><text x="0" y="48" font-size="30" font-weight="700" fill="#ffd166" textLength="1790" lengthAdjust="spacingAndGlyphs" xml:space="preserve">  PCB DESIGN  ◆  PIXHAWK  ◆  MAVLINK  ◆  BEAGLEBONE  ◆  U-BOOT  ◆  GDB  ◆  GIT  ◆  WIRESHARK  ◆  PYTHON  ◆  C++  ◆</text><text x="1800" y="48" font-size="30" font-weight="700" fill="#ffd166" textLength="1790" lengthAdjust="spacingAndGlyphs" xml:space="preserve">  PCB DESIGN  ◆  PIXHAWK  ◆  MAVLINK  ◆  BEAGLEBONE  ◆  U-BOOT  ◆  GDB  ◆  GIT  ◆  WIRESHARK  ◆  PYTHON  ◆  C++  ◆</text><animateTransform attributeName="transform" type="translate" from="-1800 0" to="0 0" dur="28s" repeatCount="indefinite"/></g></g></svg>
