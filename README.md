@@ -21,6 +21,10 @@ I am an **Electronics and Communication Engineering graduate (2026)** who works 
 <tr><td align="center"><b>Hobbies</b></td><td>Blinking LEDs, watching drones</td><td align="center"><b>Mission</b></td><td>Get my human hired in embedded</td></tr>
 </table>
 
+<p align="center"><b>Chip has moods too</b></p>
+
+<p align="center"><img src="assets/chip-moods.svg" alt="Chip debugging, flashing firmware, celebrating and waiting for a recruiter reply" width="100%"></p>
+
 <img src="assets/s-projects.svg" alt="Projects" width="100%">
 
 <p align="center"><b>Click any card to open the code.</b></p>
