@@ -11,6 +11,16 @@
 
 I am an **Electronics and Communication Engineering graduate (2026)** who works close to the hardware: firmware, Embedded C, Linux systems and circuit boards. My drone delivery work has gone **from idea to prototype to published paper**.
 
+<h2 align="center">Meet Chip, my little coding sidekick</h2>
+
+<p align="center"><img src="assets/chip.svg" alt="Chip, a friendly animated microcontroller mascot, waving in Ajay's tiny lab with an ESP32 board, oscilloscope, delivery drone, plant and a cup of tea" width="100%"></p>
+
+<table align="center">
+<tr><td align="center"><b>Name</b></td><td>Chip</td><td align="center"><b>Human</b></td><td>Ajay</td></tr>
+<tr><td align="center"><b>Species</b></td><td>Tiny friendly microcontroller</td><td align="center"><b>Favourite topic</b></td><td>UART, of course</td></tr>
+<tr><td align="center"><b>Hobbies</b></td><td>Blinking LEDs, watching drones</td><td align="center"><b>Mission</b></td><td>Get my human hired in embedded</td></tr>
+</table>
+
 <img src="assets/s-projects.svg" alt="Projects" width="100%">
 
 <p align="center"><b>Click any card to open the code.</b></p>
