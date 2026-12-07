@@ -11,6 +11,10 @@
 
 I am an **Electronics and Communication Engineering graduate (2026)** who works close to the hardware: firmware, Embedded C, Linux systems and circuit boards. My drone delivery work has gone **from idea to prototype to published paper**.
 
+<h2 align="center">Me at work (my 3D avatar)</h2>
+
+<p align="center"><img src="assets/avatar-workshop.svg" alt="3D-style avatar of Ajay in a t-shirt and jeans, soldering a drone flight controller at his workbench, with Chip helping" width="100%"></p>
+
 <h2 align="center">Meet Chip, my little coding sidekick</h2>
 
 <p align="center"><img src="assets/chip.svg" alt="Chip, a friendly animated microcontroller mascot, waving in Ajay's tiny lab with an ESP32 board, oscilloscope, delivery drone, plant and a cup of tea" width="100%"></p>
