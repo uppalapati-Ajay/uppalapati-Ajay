@@ -25,6 +25,14 @@ I am an **Electronics and Communication Engineering graduate (2026)** who works 
 
 <p align="center"><img src="assets/chip-moods.svg" alt="Chip debugging, flashing firmware, celebrating and waiting for a recruiter reply" width="100%"></p>
 
+<h2 align="center">Explore my work in 3D</h2>
+
+<p align="center">Every planet is one of my projects. Drag to rotate, scroll to zoom, tap a planet to open it.</p>
+
+<p align="center"><a href="https://uppalapati-ajay.github.io/uppalapati-Ajay/"><img src="assets/galaxy-3d.webp" alt="Preview of my interactive 3D Project Galaxy: eight project planets orbiting a core labelled AJAY, with a project card opening" width="100%"></a></p>
+
+<p align="center"><a href="https://uppalapati-ajay.github.io/uppalapati-Ajay/"><img src="https://img.shields.io/badge/Open%20the%20live%203D%20site-ff6ad5?style=for-the-badge" alt="Open the live 3D site"></a> <a href="assets/galaxy-poster.png"><img src="https://img.shields.io/badge/Full%20resolution%20poster-36e0ff?style=for-the-badge" alt="Full resolution poster"></a></p>
+
 <img src="assets/s-projects.svg" alt="Projects" width="100%">
 
 <p align="center"><b>Click any card to open the code.</b></p>
