@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Boarding pass: Ajay Uppalapati, from ECE 2026 to an embedded or firmware team. Status: open to work.">
+<defs>
+<linearGradient id="tk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d1442"/><stop offset="1" stop-color="#150f30"/></linearGradient>
+<linearGradient id="hd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff6ad5"/><stop offset="1" stop-color="#a98bff"/></linearGradient>
+<linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb3e6"/><stop offset="1" stop-color="#b79cff"/></linearGradient>
+<mask id="m"><rect width="1200" height="340" fill="#fff"/><circle cx="880" cy="14" r="22" fill="#000"/><circle cx="880" cy="326" r="22" fill="#000"/><circle cx="0" cy="170.0" r="20" fill="#000"/><circle cx="1200" cy="170.0" r="20" fill="#000"/></mask>
+<clipPath id="bc"><rect x="930" y="170" width="220" height="80"/></clipPath>
+<path id="arc" d="M150 150 Q360 70 570 150"/>
+</defs>
+<rect width="1200" height="340" fill="#0b0720"/>
+<g mask="url(#m)"><rect x="10" y="10" width="1180" height="320" rx="26" fill="url(#tk)" stroke="#4b3a8f" stroke-width="2"/>
+<path d="M10 36 Q10 10 36 10 H1164 Q1190 10 1190 36 V70 H10Z" fill="url(#hd)"/></g>
+<text x="44" y="52" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="800" letter-spacing="5" fill="#0b0720">EMBEDDED AIR</text>
+<text x="860" y="52" text-anchor="end" font-family="'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="4" fill="#0b0720">BOARDING PASS</text>
+<text x="1156" y="52" text-anchor="end" font-family="'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="4" fill="#0b0720">GROUP 1</text>
+<line x1="880" y1="76" x2="880" y2="314" stroke="#4b3a8f" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>
+<!-- route -->
+<text x="44" y="110" font-family="'Segoe UI',Arial,sans-serif" font-size="12" letter-spacing="3" fill="#b3a9d9">PASSENGER</text>
+<text x="44" y="136" font-family="'Segoe UI',Arial,sans-serif" font-size="26" font-weight="800" fill="#f7f5ff">UPPALAPATI / AJAY</text>
+<text x="44" y="206" font-family="Consolas,'Courier New',monospace" font-size="62" font-weight="800" fill="#36e0ff">ECE</text>
+<text x="44" y="228" font-family="'Segoe UI',Arial,sans-serif" font-size="12" letter-spacing="2" fill="#b3a9d9">CLASS OF 2026</text>
+<text x="630" y="206" font-family="Consolas,'Courier New',monospace" font-size="62" font-weight="800" fill="#ff6ad5">FW</text>
+<text x="630" y="228" font-family="'Segoe UI',Arial,sans-serif" font-size="12" letter-spacing="2" fill="#b3a9d9">EMBEDDED TEAM</text>
+<use href="#arc" fill="none" stroke="#4b3a8f" stroke-width="3" stroke-dasharray="4 10" stroke-linecap="round" transform="translate(0 56)"><animate attributeName="stroke-dashoffset" values="28;0" dur="1.6s" repeatCount="indefinite"/></use>
+<!-- Chip flies along the route -->
+<g transform="translate(0 56)"><g><animateMotion dur="5s" repeatCount="indefinite" rotate="0"><mpath href="#arc"/></animateMotion>
+<g transform="scale(.18) translate(0 -20)"><rect x="-108" y="-26" width="22" height="13" rx="4" fill="#ffb86b"/><rect x="86" y="-26" width="22" height="13" rx="4" fill="#ffb86b"/><rect x="-90" y="-88" width="180" height="172" rx="42" fill="url(#body)" stroke="#f7f5ff" stroke-width="6"/><ellipse cx="-30" cy="-6" rx="19" ry="23" fill="#fff"/><circle cx="-21" cy="-3" r="11" fill="#2a1a5c"/><ellipse cx="34" cy="-6" rx="19" ry="23" fill="#fff"/><circle cx="43" cy="-3" r="11" fill="#2a1a5c"/><path d="M-20 40 Q10 66 40 40" fill="none" stroke="#2a1a5c" stroke-width="7" stroke-linecap="round"/><line x1="0" y1="-88" x2="0" y2="-124" stroke="#b79cff" stroke-width="8"/><circle cx="0" cy="-130" r="14" fill="#36e0ff"/></g></g></g>
+<circle cx="150" cy="206" r="7" fill="#36e0ff"/><circle cx="570" cy="206" r="7" fill="#ff6ad5"><animate attributeName="r" values="7;11;7" dur="1.6s" repeatCount="indefinite"/></circle>
+
+<text x="44" y="258" font-family="'Segoe UI',Arial,sans-serif" font-size="12" letter-spacing="3" fill="#b3a9d9">ROLE</text><text x="44" y="282" font-family="'Segoe UI',Arial,sans-serif" font-size="17" font-weight="700" fill="#f7f5ff">Embedded, firmware, Linux</text>
+<text x="330" y="258" font-family="'Segoe UI',Arial,sans-serif" font-size="12" letter-spacing="3" fill="#b3a9d9">CORE</text><text x="330" y="282" font-family="'Segoe UI',Arial,sans-serif" font-size="17" font-weight="700" fill="#f7f5ff">Embedded C, Linux, MCUs</text>
+<text x="580" y="258" font-family="'Segoe UI',Arial,sans-serif" font-size="12" letter-spacing="3" fill="#b3a9d9">PROOF</text><text x="580" y="282" font-family="'Segoe UI',Arial,sans-serif" font-size="17" font-weight="700" fill="#f7f5ff">1 paper, 3 spot awards, 8 repos</text>
+<text x="44" y="316" font-family="Consolas,'Courier New',monospace" font-size="14" fill="#6b55c9">GATE: HIRE-ME   SEAT: 1A   BASE: ANDHRA PRADESH</text>
+<text x="920" y="110" font-family="'Segoe UI',Arial,sans-serif" font-size="12" letter-spacing="3" fill="#b3a9d9">STATUS</text>
+<circle cx="928" cy="136" r="9" fill="#7dffb0"><animate attributeName="opacity" values="1;.25;1" dur="1.4s" repeatCount="indefinite"/></circle>
+<text x="950" y="144" font-family="'Segoe UI',Arial,sans-serif" font-size="24" font-weight="800" fill="#7dffb0">OPEN TO WORK</text>
+<g clip-path="url(#bc)"><rect x="930" y="176" width="6" height="70" fill="#f7f5ff"/><rect x="939" y="176" width="3" height="70" fill="#f7f5ff"/><rect x="946" y="176" width="6" height="70" fill="#f7f5ff"/><rect x="954" y="176" width="4" height="70" fill="#f7f5ff"/><rect x="960" y="176" width="2" height="70" fill="#f7f5ff"/><rect x="964" y="176" width="2" height="70" fill="#f7f5ff"/><rect x="969" y="176" width="4" height="70" fill="#f7f5ff"/><rect x="975" y="176" width="4" height="70" fill="#f7f5ff"/><rect x="983" y="176" width="2" height="70" fill="#f7f5ff"/><rect x="989" y="176" width="2" height="70" fill="#f7f5ff"/><rect x="993" y="176" width="2" height="70" fill="#f7f5ff"/><rect x="998" y="176" width="3" height="70" fill="#f7f5ff"/><rect x="1003" y="176" width="4" height="70" fill="#f7f5ff"/><rect x="1009" y="176" width="2" height="70" fill="#f7f5ff"/><rect x="1013" y="176" width="6" height="70" fill="#f7f5ff"/><rect x="1023" y="176" width="4" height="70" fill="#f7f5ff"/><rect x="1029" y="176" width="2" height="70" fill="#f7f5ff"/><rect x="1033" y="176" width="2" height="70" fill="#f7f5ff"/><rect x="1037" y="176" width="2" height="70" fill="#f7f5ff"/><rect x="1041" y="176" width="2" height="70" fill="#f7f5ff"/><rect x="1046" y="176" width="3" height="70" fill="#f7f5ff"/><rect x="1051" y="176" width="6" height="70" fill="#f7f5ff"/><rect x="1061" y="176" width="2" height="70" fill="#f7f5ff"/><rect x="1065" y="176" width="2" height="70" fill="#f7f5ff"/><rect x="1070" y="176" width="3" height="70" fill="#f7f5ff"/><rect x="1075" y="176" width="3" height="70" fill="#f7f5ff"/><rect x="1081" y="176" width="2" height="70" fill="#f7f5ff"/><rect x="1085" y="176" width="3" height="70" fill="#f7f5ff"/><rect x="1090" y="176" width="3" height="70" fill="#f7f5ff"/><rect x="1096" y="176" width="6" height="70" fill="#f7f5ff"/><rect x="1106" y="176" width="2" height="70" fill="#f7f5ff"/><rect x="1112" y="176" width="3" height="70" fill="#f7f5ff"/><rect x="1117" y="176" width="3" height="70" fill="#f7f5ff"/><rect x="1123" y="176" width="3" height="70" fill="#f7f5ff"/><rect x="1129" y="176" width="3" height="70" fill="#f7f5ff"/><rect x="1134" y="176" width="4" height="70" fill="#f7f5ff"/><rect x="1141" y="176" width="2" height="70" fill="#f7f5ff"/><rect x="1145" y="176" width="3" height="70" fill="#f7f5ff"/>
+<rect x="930" y="170" width="3" height="80" fill="#ff6ad5" opacity=".85"><animate attributeName="x" values="926;1148;926" dur="2.8s" repeatCount="indefinite"/></rect></g>
+<text x="1040" y="274" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#b3a9d9">uppalapatiajay72@gmail.com</text>
+<text x="1040" y="310" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" letter-spacing="3" fill="#6b55c9">TAP TO EMAIL</text>
+</svg>

@@ -52,6 +52,8 @@ I am an **Electronics and Communication Engineering graduate (2026)** who works 
 
 </details>
 
+<img src="assets/chip-walk.svg" alt="Chip walking along a circuit-board trace" width="100%">
+
 <img src="assets/s-paper.svg" alt="Published research" width="100%">
 
 <a href="https://doi.org/10.56726/IRJMETS95886"><img src="assets/paper.svg" alt="A Smart Drone Delivery System for Medicine and Essentials, IRJMETS, April 2026" width="100%"></a>
@@ -108,6 +110,8 @@ I am an **Electronics and Communication Engineering graduate (2026)** who works 
 <img src="assets/datasheet.svg" alt="AJAY-2026 datasheet with skills as chip pins" width="100%">
 
 </details>
+
+<img src="assets/chip-walk-back.svg" alt="Chip walking back along a circuit-board trace" width="100%">
 
 <img src="assets/s-journey.svg" alt="My journey" width="100%">
 
@@ -228,7 +232,13 @@ Setting bit 0 turns `0x5A` into `0x5B`. Clearing bit 4 then gives `0x4B`.
 
 </details>
 
+<p align="center"><b>The snake eats my contributions (updates every 12 hours)</b></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/uppalapati-Ajay/uppalapati-Ajay/output/github-snake.svg" alt="Snake game eating my GitHub contribution graph" width="100%"></p>
+
 <img src="assets/s-connect.svg" alt="Connect" width="100%">
+
+<a href="mailto:uppalapatiajay72@gmail.com"><img src="assets/boarding-pass.svg" alt="Boarding pass: Ajay Uppalapati, ECE class of 2026, to an embedded or firmware team. Status: open to work." width="100%"></a>
 
 <p align="center">
 <b>Hiring for embedded or firmware roles? I would love to talk.</b><br><br>
