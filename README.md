@@ -13,7 +13,7 @@ I am an **Electronics and Communication Engineering graduate (2026)** who works 
 
 <h2 align="center">Me at work (my 3D avatar)</h2>
 
-<p align="center"><img src="assets/avatar-workshop.svg" alt="3D-style avatar of Ajay in a t-shirt and jeans, soldering a drone flight controller at his workbench, with Chip helping" width="100%"></p>
+<p align="center"><img src="assets/avatar-3d.webp" alt="Animated 3D character of Ajay in a t-shirt and jeans, soldering a drone flight controller at his workbench, then cheering as the repaired drone takes off, with Chip the mascot helping" width="100%"></p>
 
 <h2 align="center">Meet Chip, my little coding sidekick</h2>
 
