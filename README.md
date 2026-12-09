@@ -13,7 +13,7 @@ I am an **Electronics and Communication Engineering graduate (2026)** who works 
 
 <h2 align="center">Me at work (my cartoon avatar)</h2>
 
-<p align="center"><img src="assets/avatar-cartoon.svg" alt="Animated cartoon boy Ajay in a lilac t-shirt and jeans repairing a little drone at his workbench, then cheering as it flies, with Chip the mascot helping" width="100%"></p>
+<p align="center"><img src="assets/avatar-cartoon.svg" alt="Animated cartoon boy Ajay in a lilac t-shirt soldering a little drone board at his workbench, then cheering with his arms up as the drone flies, with Chip the mascot helping" width="100%"></p>
 
 <h2 align="center">Meet Chip, my little coding sidekick</h2>
 
